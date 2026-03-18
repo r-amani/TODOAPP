@@ -19,11 +19,8 @@ A modern, feature-rich To-Do List desktop application built using Python and Tki
 
 ## 📸 Preview
 
-*(Add a screenshot here — highly recommended)*
+<img width="505" height="665" alt="image" src="https://github.com/user-attachments/assets/5c87fb2e-747c-4b66-88bd-e68b3698bed9" />
 
-```bash
-screenshot.png
-```
 
 ---
 
